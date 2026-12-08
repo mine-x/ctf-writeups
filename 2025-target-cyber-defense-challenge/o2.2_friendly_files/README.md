@@ -1,4 +1,4 @@
-# Touchy Templates
+# Friendly files
 
 Points: 300
 
