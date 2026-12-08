@@ -1,4 +1,4 @@
-# Permission pathways
+# Suspicious SMB
 
 Points: 200
 
