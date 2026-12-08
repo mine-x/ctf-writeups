@@ -1,4 +1,4 @@
-# Permission pathways
+# Lousy LDAP
 
 Points: 200
 
